@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 58d1db39907ecf1469ca193ac565b6e5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2942229564684150306
+    second: Main Character Portrait_0
+  - first:
+      213: -1082249105279075542
+    second: Main Character Portrait_1
+  - first:
+      213: -4334082842596409049
+    second: Main Character Portrait_2
+  - first:
+      213: -1037628614304168234
+    second: Main Character Portrait_3
+  - first:
+      213: 6232668537816962402
+    second: Main Character Portrait_4
+  - first:
+      213: 3468016668957941978
+    second: Main Character Portrait_5
+  - first:
+      213: 2856628361947914279
+    second: Main Character Portrait_6
+  - first:
+      213: -3241192102537231412
+    second: Main Character Portrait_7
+  - first:
+      213: -5984708447773617830
+    second: Main Character Portrait_8
+  - first:
+      213: -5809915549500993703
+    second: Main Character Portrait_9
+  - first:
+      213: -7739227690094958262
+    second: Main Character Portrait_10
+  - first:
+      213: 4494013789528869798
+    second: Main Character Portrait_11
+  - first:
+      213: -556018654764941438
+    second: Main Character Portrait_12
+  - first:
+      213: -8743867749810711094
+    second: Main Character Portrait_13
+  - first:
+      213: 2593023490454875963
+    second: Main Character Portrait_14
+  - first:
+      213: 8822245419579853487
+    second: Main Character Portrait_15
+  - first:
+      213: 2845017972781746364
+    second: Main Character Portrait_16
+  - first:
+      213: 6318609072809253550
+    second: Main Character Portrait_17
+  - first:
+      213: 6580408129692345953
+    second: Main Character Portrait_18
+  - first:
+      213: -7249062175555128346
+    second: Main Character Portrait_19
+  - first:
+      213: -8349148559554775675
+    second: Main Character Portrait_20
+  - first:
+      213: 3511792523268012897
+    second: Main Character Portrait_21
+  - first:
+      213: 5791113344642483914
+    second: Main Character Portrait_22
+  - first:
+      213: -2736733224479072420
+    second: Main Character Portrait_23
+  - first:
+      213: -1023416424808556873
+    second: Main Character Portrait_24
+  - first:
+      213: 8728001178901381329
+    second: Main Character Portrait_25
+  - first:
+      213: -5681313707163303702
+    second: Main Character Portrait_26
+  - first:
+      213: 367299146427138140
+    second: Main Character Portrait_27
+  - first:
+      213: -6068708557324076467
+    second: Main Character Portrait_28
+  - first:
+      213: -2339099713185109510
+    second: Main Character Portrait_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Main Character Portrait_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 145
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226a6a25336e4d820800000000000000
+      internalID: 2942229564684150306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main Character Portrait_1
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 145
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2b3b593c241bf0f0800000000000000
+      internalID: -1082249105279075542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main Character Portrait_2
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 145
+        width: 38
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7210deb1e9e3ad3c0800000000000000
+      internalID: -4334082842596409049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main Character Portrait_3
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 145
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d68e9bd54a9991f0800000000000000
+      internalID: -1037628614304168234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main Character Portrait_4
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 145
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26555575303ee7650800000000000000
+      internalID: 6232668537816962402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main Character Portrait_5
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 145
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad02f5c39ced02030800000000000000
+      internalID: 3468016668957941978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main Character Portrait_6
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 145
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72026313c58c4a720800000000000000
+      internalID: 2856628361947914279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main Character Portrait_7
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 145
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc3877f84f8f403d0800000000000000
+      internalID: -3241192102537231412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main Character Portrait_8
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 145
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a519c26006b02fca0800000000000000
+      internalID: -5984708447773617830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main Character Portrait_9
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 145
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f89f807980f5fa0800000000000000
+      internalID: -5809915549500993703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main Character Portrait_10
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 81
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a49e5088b6db89490800000000000000
+      internalID: -7739227690094958262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main Character Portrait_11
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 83
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ab43943bb1fd5e30800000000000000
+      internalID: 4494013789528869798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main Character Portrait_12
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 83
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28fbe3abaff9848f0800000000000000
+      internalID: -556018654764941438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main Character Portrait_13
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 81
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac5d989cb9a87a680800000000000000
+      internalID: -8743867749810711094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main Character Portrait_14
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 79
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f6eca40254cf320800000000000000
+      internalID: 2593023490454875963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main Character Portrait_15
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 81
+        width: 38
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faacf538779ee6a70800000000000000
+      internalID: 8822245419579853487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main Character Portrait_16
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 81
+        width: 38
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb8024fc5c88b7720800000000000000
+      internalID: 2845017972781746364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main Character Portrait_17
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 81
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa1b5b697530b750800000000000000
+      internalID: 6318609072809253550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main Character Portrait_18
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 81
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 166a767545e425b50800000000000000
+      internalID: 6580408129692345953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main Character Portrait_19
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 81
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e3f057cb58266b90800000000000000
+      internalID: -7249062175555128346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main Character Portrait_20
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 17
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 585f5caee9dd12c80800000000000000
+      internalID: -8349148559554775675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main Character Portrait_21
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 17
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b334291b46cb030800000000000000
+      internalID: 3511792523268012897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main Character Portrait_22
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 17
+        width: 36
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac6807187ea2e5050800000000000000
+      internalID: 5791113344642483914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main Character Portrait_23
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 17
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5f5ae5d1ab250ad0800000000000000
+      internalID: -2736733224479072420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main Character Portrait_24
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 17
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b65cf51f281cc1f0800000000000000
+      internalID: -1023416424808556873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main Character Portrait_25
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 17
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d08b9b44d6102970800000000000000
+      internalID: 8728001178901381329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main Character Portrait_26
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 17
+        width: 36
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae049f2c84be721b0800000000000000
+      internalID: -5681313707163303702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main Character Portrait_27
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 17
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c50081da0a8e81500800000000000000
+      internalID: 367299146427138140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main Character Portrait_28
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 17
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a335378bd97cba0800000000000000
+      internalID: -6068708557324076467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Main Character Portrait_29
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 17
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af922653439d98fd0800000000000000
+      internalID: -2339099713185109510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Main Character Portrait_0: 2942229564684150306
+      Main Character Portrait_1: -1082249105279075542
+      Main Character Portrait_10: -7739227690094958262
+      Main Character Portrait_11: 4494013789528869798
+      Main Character Portrait_12: -556018654764941438
+      Main Character Portrait_13: -8743867749810711094
+      Main Character Portrait_14: 2593023490454875963
+      Main Character Portrait_15: 8822245419579853487
+      Main Character Portrait_16: 2845017972781746364
+      Main Character Portrait_17: 6318609072809253550
+      Main Character Portrait_18: 6580408129692345953
+      Main Character Portrait_19: -7249062175555128346
+      Main Character Portrait_2: -4334082842596409049
+      Main Character Portrait_20: -8349148559554775675
+      Main Character Portrait_21: 3511792523268012897
+      Main Character Portrait_22: 5791113344642483914
+      Main Character Portrait_23: -2736733224479072420
+      Main Character Portrait_24: -1023416424808556873
+      Main Character Portrait_25: 8728001178901381329
+      Main Character Portrait_26: -5681313707163303702
+      Main Character Portrait_27: 367299146427138140
+      Main Character Portrait_28: -6068708557324076467
+      Main Character Portrait_29: -2339099713185109510
+      Main Character Portrait_3: -1037628614304168234
+      Main Character Portrait_4: 6232668537816962402
+      Main Character Portrait_5: 3468016668957941978
+      Main Character Portrait_6: 2856628361947914279
+      Main Character Portrait_7: -3241192102537231412
+      Main Character Portrait_8: -5984708447773617830
+      Main Character Portrait_9: -5809915549500993703
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
