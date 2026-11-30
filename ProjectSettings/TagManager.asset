@@ -6,11 +6,14 @@ TagManager:
   tags:
   - Note
   - Enemy
+  - CoffeeSpill
+  - NPC
+  - HealthPickup
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Player
   - Water
   - UI
   - 
@@ -42,6 +45,9 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: Player
+    uniqueID: 745859255
     locked: 0
   m_RenderingLayers:
   - Default
